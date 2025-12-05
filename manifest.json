@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Reader Mode Extractor",
+  "version": "1.0",
+  "description": "Extract a specific DOM element and display it in reading mode.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
